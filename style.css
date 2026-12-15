@@ -213,15 +213,7 @@ form select:focus {
   border-color: transparent;
 }
 
-/* PRIVACY NOTE */
 
-.privacy-note {
-  background: #eef6fc;
-  padding: 16px;
-  border-radius: 8px;
-  margin-top: 25px;
-  font-size: 13px;
-}
 
 .privacy-note p {
   color: #53677e;
